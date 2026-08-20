@@ -35,3 +35,22 @@ else if (operator === "/"){
 }
 }
 
+let displayValue = 0;
+const display = document.querySelector(".current-operand");
+const numberButtons = document.querySelectorAll(".btn-number");
+function updateDisplay(){
+    display.textContent = displayValue;
+}
+numberButtons.forEach(button => {
+button.addEventListener("click", () => {
+
+    const digits = button.textContent;
+    if(displayValue === "0"){
+        displayValue = digits;
+    }
+    else {
+        displayValue += digits;
+    }
+    updateDisplay();
+});
+});

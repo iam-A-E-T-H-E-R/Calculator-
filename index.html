@@ -10,46 +10,62 @@
 </head>
 
 <body>
-    <main>
-        <div class="calculator-framework">
-            <div class="conteiner-result">
-                <div class="container-switch-theme">
-                    <div class="btn-switch">
-                        <div class="switch-theme"></div>
-                    </div>
-                    <p class="inscription-theme">Switch to Dark</p>
-                </div>
+<main>
+    <div class="calculator">
+        <!-- Дисплей с переключателем и двумя строками вывода -->
+        <div class="display-container">
+            <div class="theme-switch">
+                <button class="switch-btn" aria-label="Toggle theme">
+                    <span class="switch-circle">☀️</span>
+                </button>
+                <span class="theme-label">Switch to Dark</span>
             </div>
-            <div class="container-operations">
-                <div class="conteiner-icon-btn">
-                    <button class="icon-btn">⏱</button>
-                    <button class="icon-btn">⌫</button>
-                </div>
-                <div class="container-btns">
-                    <button class="sign">C</button>
-                    <button class="sign">( )</button>
-                    <button class="sign">%</button>
-                    <button class="operator">/</button>
-                    <button class="number">7</button>
-                    <button class="number">8</button>
-                    <button class="number">9</button>
-                    <button class="operator">x</button>
-                    <button class="number">4</button>
-                    <button class="number">5</button>
-                    <button class="number">6</button>
-                    <button class="operator">-</button>
-                    <button class="number">1</button>
-                    <button class="number">2</button>
-                    <button class="number">3</button>
-                    <button class="operator">+</button>
-                    <button class="number">+/-</button>
-                    <button class="number">0</button>
-                    <button class="number">.</button>
-                    <button class="operator">=</button>
-                </div>
+
+            <div class="screen">
+                <div class="previous-operand">45 x 24</div>
+                <div class="current-operand">0</div>
             </div>
         </div>
-    </main>
+
+        <!-- Панель управления и клавиатура -->
+        <div class="keypad-container">
+            <div class="tools-bar">
+                <div class="left-tools">
+                    <button class="icon-btn" aria-label="History">⏱</button>
+                    <button class="icon-btn" aria-label="Expand">⤢</button>
+                </div>
+                <button class="icon-btn backspace-btn" aria-label="Backspace">⌫</button>
+            </div>
+
+            <div class="buttons-grid">
+                <button class="btn btn-action">C</button>
+                <button class="btn btn-action">( )</button>
+                <button class="btn btn-action">%</button>
+                <button class="btn btn-operator">/</button>
+
+                <button class="btn btn-number">7</button>
+                <button class="btn btn-number">8</button>
+                <button class="btn btn-number">9</button>
+                <button class="btn btn-operator">x</button>
+
+                <button class="btn btn-number">4</button>
+                <button class="btn btn-number">5</button>
+                <button class="btn btn-number">6</button>
+                <button class="btn btn-operator">-</button>
+
+                <button class="btn btn-number">1</button>
+                <button class="btn btn-number">2</button>
+                <button class="btn btn-number">3</button>
+                <button class="btn btn-operator">+</button>
+
+                <button class="btn btn-number">+/-</button>
+                <button class="btn btn-number">0</button>
+                <button class="btn btn-number">.</button>
+                <button class="btn btn-equals">=</button>
+            </div>
+        </div>
+    </div>
+</main>
 </body>
 
 </html>
